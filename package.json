@@ -45,7 +45,7 @@
   },
   "devDependencies": {
     "gh-pages": "^6.1.1",
-    "prettier": "^3.10.1"
+    "prettier": "^3.10.2"
   },
   "keywords": [
     "gatsby",
