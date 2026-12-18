@@ -1,7 +1,9 @@
 import React from 'react';
 import Layout from '../components/Layout';
 import titlecard from "../assets/images/new_show.png"
-import iins from "../../static/IINS_Legs.jpeg"
+import thebuzza from "../../static/the_buzz_a.png"
+import thebuzzb from "../../static/the_buzz_b.png"
+import prelims from "../../static/2027_prelims.png"
 
 
 const shows = [
@@ -11,9 +13,19 @@ const shows = [
     alt: "Title Card for Upcoming Shows",
   },
   {
-    href: "https://ifineededsomeone.carrd.co",
-    imgSrc: iins,
-    alt: "If I Needed Someone",
+    //href: "https://ifineededsomeone.carrd.co",
+    imgSrc: thebuzzb,
+    alt: "The Buzz",
+  },
+  {
+    //href: "https://ifineededsomeone.carrd.co",
+    imgSrc: prelims,
+    alt: "2027 Prelims",
+  },
+  {
+    //href: "https://ifineededsomeone.carrd.co",
+    imgSrc: thebuzza,
+    alt: "The Buzz",
   },
 ];
 
